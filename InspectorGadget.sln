@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InspectorGadget", "InspectorGadget.csproj", "{F60A70DE-8177-604F-69B8-A7F6BE27CDE8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F60A70DE-8177-604F-69B8-A7F6BE27CDE8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F60A70DE-8177-604F-69B8-A7F6BE27CDE8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F60A70DE-8177-604F-69B8-A7F6BE27CDE8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F60A70DE-8177-604F-69B8-A7F6BE27CDE8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5F0BFCBF-06A4-4AC6-9306-CC5B6B991D6F}
+	EndGlobalSection
+EndGlobal

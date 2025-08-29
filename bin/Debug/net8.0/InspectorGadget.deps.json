@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "InspectorGadget/1.0.0": {
+        "runtime": {
+          "InspectorGadget.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "InspectorGadget/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

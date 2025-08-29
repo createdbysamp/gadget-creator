@@ -1,0 +1,14 @@
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/bin/Debug/net8.0/InspectorGadget
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/bin/Debug/net8.0/InspectorGadget.deps.json
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/bin/Debug/net8.0/InspectorGadget.runtimeconfig.json
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/bin/Debug/net8.0/InspectorGadget.dll
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/bin/Debug/net8.0/InspectorGadget.pdb
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/InspectorGadget.GeneratedMSBuildEditorConfig.editorconfig
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/InspectorGadget.AssemblyInfoInputs.cache
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/InspectorGadget.AssemblyInfo.cs
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/InspectorGadget.csproj.CoreCompileInputs.cache
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/InspectorGadget.dll
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/refint/InspectorGadget.dll
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/InspectorGadget.pdb
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/InspectorGadget.genruntimeconfig.cache
+/Users/peezyg/Desktop/5-dotnet/InspectorGadget/obj/Debug/net8.0/ref/InspectorGadget.dll
